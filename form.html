@@ -8,8 +8,40 @@
     <div>
       <a href="/">HOME</a> | 
       <a href="/form.html">CADASTRO</a> |
-      
+
     </div>
     <h1>PAGINA CADASTRO</h1>    
+    <form action="https://www.w3schools.com/action_page.php" target="_self">
+      <div>
+        <div>
+          <label for="pname">Nome Completo:</label>
+          <input type="text" id="pname" name="pname" placeholder="Ex: Maria Silva">
+        </div>
+        <div>
+          <label for="psexo">Sexo:</label>
+          <select name="psexo" id="psexo">
+            <option selected hidden>Selecione o sexo</option>
+            <option value="M">Masculino</option>
+            <option value="F">Feminino</option>
+            <option value="O">Outros</option>
+          </select>
+        </div>
+        <div>
+          <label for="pfone">Telefone:</label>
+          <input type="text" id="pfone" name="pfone" placeholder="Ex: 41 992129111">
+        </div>
+        <div>
+          <label>Você aceita que entremos em contato com você?</label> <br>
+          <input type="radio" id="aceito" name="paceito" value="S">
+          <label for="aceito">Sim, aceito receber contato.</label> <br>
+          <input type="radio" id="rejeito" name="paceito" value="N">
+          <label for="rejeito">Não aceito receber mais informações e quero perder esta oportunidade.</label>
+        </div>
+        <div>
+          <input type="submit" id="submit" value="Enviar">
+        </div>
+      </div>
+    </form>
+      <script src="/js/form.js"></script>
   </body>
 </html>
