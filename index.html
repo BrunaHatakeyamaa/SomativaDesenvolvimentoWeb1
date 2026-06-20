@@ -3,32 +3,46 @@
   <head>
     <meta charset="utf-8">
     <title>Empreendimentos PUC</title>
-    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="./style/style.css">
+    <link rel="stylesheet" href="/style/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Pliant:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   </head>
   <body>
-    <div>
-      <a href="/">HOME</a> | 
-      <a href="/form.html">CADASTRO</a> |
-      <a href="/about.html">ABOUT</a>
-    </div>
-    <h1>PAGINA HOME</h1>
-    <div>
-      <div>
-        <img src="/assets/externa.webp" alt="Imagem externa do empreendimento" style="width: 500px;">
+    <nav class="navbar navbar-inverse" >
+      <div class="container-fluid">
+        <div>
+          <ul class="nav navbar-nav">
+            <li><img src="/assets/logo.png" alt="logo" class="logo"></li>
+          </ul>
+          <ul class="nav navbar-nav navbar-right">
+            <li class="active"><a href="/index.html">HOME</a></li>
+            <li><a href="/form.html">CADASTRO</a></li>
+            <li><a href="/about.html">SOBRE NÓS</a></li>
+          </ul>
+        </div>
       </div>
-      <div>
+    </nav>
+    <div class="row">
+      <div class="col-6">
+        <img src="/assets/externa.webp" alt="Imagem externa do empreendimento" class="img-cima">
+      </div>
+      <div class="col-6 align-center pb-180">
         <h1>Garanta aqui <br> seu empreendimento</h1>
-        <a href="/form.html">CADASTRO</a>
+        <a href="/form.html" class="botao-cadastro">CADASTRO</a>
       </div>
     </div>
-    <div>
-      <div>
-        <p>
-          Este empreendimento residencial foi planejado para oferecer conforto, praticidade e qualidade de vida. Com arquitetura moderna, ambientes funcionais e excelente localização, reúne tudo o que você precisa para viver com segurança e bem-estar. Uma oportunidade ideal para quem busca o lar perfeito ou um investimento com grande potencial de valorização.
-        </p>
+    <div class="row">
+      <div class="col-6 align-center">
+        <div style="padding: 100px; ">
+          <p>
+            Este empreendimento residencial foi planejado para oferecer conforto, praticidade e qualidade de vida. Com arquitetura moderna, ambientes funcionais e excelente localização, reúne tudo o que você precisa para viver com segurança e bem-estar. Uma oportunidade ideal para quem busca o lar perfeito ou um investimento com grande potencial de valorização.
+          </p>
+        </div> 
       </div>
-      <div>
-        <img src="/assets/interna.jpg" alt="Imagem interna do empreendimento" style="width: 500px;">
+      <div class="col-6" >
+        <img src="/assets/interna.jpg" alt="Imagem interna do empreendimento" class="img-baixo">
       </div>
     </div>
   </body>

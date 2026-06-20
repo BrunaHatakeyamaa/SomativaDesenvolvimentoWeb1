@@ -2,46 +2,77 @@
 <html>
   <head>
     <meta charset="utf-8">
-    <title></title>
+    <title>Empreendimentos PUC</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <link rel="stylesheet" href="/style/form.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Pliant:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   </head>
   <body>
-    <div>
-      <a href="/">HOME</a> | 
-      <a href="/form.html">CADASTRO</a> |
-
-    </div>
-    <h1>PAGINA CADASTRO</h1>    
-    <form action="https://www.w3schools.com/action_page.php" target="_self">
-      <div>
+    <nav class="navbar navbar-inverse" >
+      <div class="container-fluid">
         <div>
-          <label for="pname">Nome Completo:</label>
-          <input type="text" id="pname" name="pname" placeholder="Ex: Maria Silva">
-        </div>
-        <div>
-          <label for="psexo">Sexo:</label>
-          <select name="psexo" id="psexo">
-            <option selected hidden>Selecione o sexo</option>
-            <option value="M">Masculino</option>
-            <option value="F">Feminino</option>
-            <option value="O">Outros</option>
-          </select>
-        </div>
-        <div>
-          <label for="pfone">Telefone:</label>
-          <input type="text" id="pfone" name="pfone" placeholder="Ex: 41 992129111">
-        </div>
-        <div>
-          <label>Você aceita que entremos em contato com você?</label> <br>
-          <input type="radio" id="aceito" name="paceito" value="S">
-          <label for="aceito">Sim, aceito receber contato.</label> <br>
-          <input type="radio" id="rejeito" name="paceito" value="N">
-          <label for="rejeito">Não aceito receber mais informações e quero perder esta oportunidade.</label>
-        </div>
-        <div>
-          <input type="submit" id="submit" value="Enviar">
+          <ul class="nav navbar-nav">
+            <li><img src="/assets/logo.png" alt="logo" class="logo"></li>
+          </ul>
+          <ul class="nav navbar-nav navbar-right">
+            <li><a href="/index.html">HOME</a></li>
+            <li class="active"><a href="/form.html">CADASTRO</a></li>
+            <li><a href="/about.html">SOBRE NÓS</a></li>
+          </ul>
         </div>
       </div>
-    </form>
-      <script src="/js/form.js"></script>
+    </nav>
+    <div class="row">
+      <div class="col-12">
+        <form id="formulario" action="/formAction.html" target="_self">
+          <div>
+            <div class="row">
+              <div class="col-12">
+                <label for="pname" class="d-block">Nome Completo:</label>
+                <input type="text" id="pname" name="pname" placeholder="Ex: Maria Silva" class="form-input-nome-telefone">
+                <span id="erroPname" class="erro d-block"></span>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12">
+                <label for="psexo" class="d-block">Sexo:</label>
+                <select name="psexo" id="psexo">
+                  <option selected hidden value="">Selecione o sexo</option>
+                  <option value="M">Masculino</option>
+                  <option value="F">Feminino</option>
+                  <option value="O">Outros</option>
+                </select>
+                <span id="erroSexo" class="erro d-block"></span>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12">
+                <label for="pfone" class="d-block">Telefone:</label>
+                <input type="text" id="pfone" name="pfone" placeholder="Ex: 41 992129111" class="form-input-nome-telefone">
+                <span id="erroPfone" class="erro d-block"></span>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12">
+                <label class="d-block">Você aceita que entremos em contato com você?</label> <br>
+                <input type="radio" id="aceito" name="paceito" value="S">
+                <label for="aceito">Sim, aceito receber contato.</label> <br>
+                <input type="radio" id="rejeito" name="paceito" value="N">
+                <label for="rejeito">Não aceito receber mais informações e quero perder esta oportunidade.</label>
+                <span id="erroAceito" class="erro d-block"></span>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12 align-center">
+                <button id="submit" value="Enviar">Enviar</button>
+              </div>
+            </div>
+          </div>
+        </form>
+      </div>   
+    </div>
+    <script src="/js/form.js"></script>
   </body>
 </html>

@@ -1,0 +1,24 @@
+img {
+  width: 98%;
+  border-radius: 5%;
+  
+}
+.img-cima {
+  box-shadow: 4px 8px 12px rgba(19, 41, 61, 1);
+}
+.img-baixo {
+  box-shadow: 4px 8px 12px rgb(0, 64, 94);  
+}
+h1 {
+  font-size: 49px;
+}
+.botao-cadastro {
+  border: 1px solid #fff;
+  padding: 25px;
+  background-color: aqua;
+  border-radius: 20px;
+}
+p {
+  font-size: 30px;
+  
+}
